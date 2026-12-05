@@ -1,0 +1,18 @@
+{
+  "feishu-wiki-sync:sync-pull": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "D"
+    }
+  ],
+  "feishu-wiki-sync:sync-push": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "F"
+    }
+  ]
+}

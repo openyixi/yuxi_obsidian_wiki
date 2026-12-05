@@ -1,0 +1,48 @@
+started server (IPv4/IPv6), waiting for clients
+[2026-11-14T16:40:33] NOTE: accepted client connection
+[2026-11-14T16:40:33] NOTE: client "zhangyuxi" has connected
+[2026-11-14T16:40:33] INFO: screen "zhangyuxi" grabbed clipboard 0 from "ZhangMacBook-Pro.local"
+[2026-11-14T16:40:33] INFO: screen "zhangyuxi" grabbed clipboard 1 from "ZhangMacBook-Pro.local"
+[2026-11-14T16:41:36] NOTE: reloaded configuration
+[2026-11-14T16:41:58] INFO: switch from "ZhangMacBook-Pro.local" to "zhangyuxi" at 1720,1439
+[2026-11-14T16:41:58] INFO: leaving screen
+[2026-11-14T16:41:58] WARNING: cursor may not be visible
+[2026-11-14T16:42:13] INFO: switch from "zhangyuxi" to "ZhangMacBook-Pro.local" at 1342,8
+[2026-11-14T16:42:13] INFO: entering screen
+[2026-11-14T16:42:14] INFO: switch from "ZhangMacBook-Pro.local" to "zhangyuxi" at 1657,1439
+[2026-11-14T16:42:14] INFO: leaving screen
+[2026-11-14T16:42:14] WARNING: cursor may not be visible
+[2026-11-14T16:42:15] INFO: switch from "zhangyuxi" to "ZhangMacBook-Pro.local" at 993,48
+[2026-11-14T16:42:15] INFO: entering screen
+[2026-11-14T16:43:37] INFO: switch from "ZhangMacBook-Pro.local" to "zhangyuxi" at 1275,1439
+[2026-11-14T16:43:37] INFO: leaving screen
+[2026-11-14T16:43:37] WARNING: cursor may not be visible
+[2026-11-14T16:43:46] INFO: switch from "zhangyuxi" to "ZhangMacBook-Pro.local" at 993,4
+[2026-11-14T16:43:46] INFO: entering screen
+[2026-11-14T16:46:05] NOTE: reloaded configuration
+[2026-11-14T16:46:32] INFO: switch from "ZhangMacBook-Pro.local" to "zhangyuxi" at 1606,1439
+[2026-11-14T16:46:32] INFO: leaving screen
+[2026-11-14T16:46:32] WARNING: cursor may not be visible
+[2026-11-14T16:46:42] NOTE: reloaded configuration
+[2026-11-14T16:46:49] INFO: switch from "zhangyuxi" to "ZhangMacBook-Pro.local" at 924,80
+[2026-11-14T16:46:49] INFO: entering screen
+[2026-11-14T16:46:53] INFO: switch from "ZhangMacBook-Pro.local" to "zhangyuxi" at 1158,1439
+[2026-11-14T16:46:53] INFO: leaving screen
+[2026-11-14T16:46:53] WARNING: cursor may not be visible
+[2026-11-14T16:46:55] INFO: switch from "zhangyuxi" to "ZhangMacBook-Pro.local" at 866,16
+[2026-11-14T16:46:55] INFO: entering screen
+[2026-11-14T16:47:08] INFO: switch from "ZhangMacBook-Pro.local" to "zhangyuxi" at 1739,1439
+[2026-11-14T16:47:08] INFO: leaving screen
+[2026-11-14T16:47:08] WARNING: cursor may not be visible
+[2026-11-14T16:47:12] INFO: switch from "zhangyuxi" to "ZhangMacBook-Pro.local" at 1259,18
+[2026-11-14T16:47:12] INFO: entering screen
+[2026-11-14T16:47:52] INFO: switch from "ZhangMacBook-Pro.local" to "zhangyuxi" at 2389,1439
+[2026-11-14T16:47:52] INFO: leaving screen
+[2026-11-14T16:47:52] WARNING: cursor may not be visible
+[2026-11-14T16:47:53] INFO: switch from "zhangyuxi" to "ZhangMacBook-Pro.local" at 1301,35
+[2026-11-14T16:47:53] INFO: entering screen
+[2026-11-14T16:47:57] INFO: switch from "ZhangMacBook-Pro.local" to "zhangyuxi" at 2157,1439
+[2026-11-14T16:47:57] INFO: leaving screen
+[2026-11-14T16:47:57] WARNING: cursor may not be visible
+[2026-11-14T16:48:01] INFO: switch from "zhangyuxi" to "ZhangMacBook-Pro.local" at 1177,6
+[2026-11-14T16:48:01] INFO: entering screen
